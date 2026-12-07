@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exauren | Applied Research for Complex Environments</title>
+<meta name="description" content="Pre-registered, reproducible research on public enforcement records, beginning with whether documented high-energy hazards predict the serious injuries that follow. The research program of LeanLogic Systems, LLC.">
+<link rel="canonical" href="https://www.exauren.ai/">
+<link rel="icon" type="image/png" href="assets/exauren-mark-og.png">
+
+<!-- Block A, revised 2026-12-04: research identity, hosted on GitHub Pages under the exauren.ai domain. -->
+
+<!-- Social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Exauren">
+<meta property="og:url" content="https://www.exauren.ai/">
+<meta property="og:title" content="Exauren | Applied Research for Complex Environments">
+<meta property="og:description" content="Pre-registered, reproducible research on public enforcement records, beginning with whether documented high-energy hazards predict the serious injuries that follow. The research program of LeanLogic Systems, LLC.">
+<meta property="og:image" content="https://www.exauren.ai/assets/exauren-mark-og.png">
+<meta property="og:image:alt" content="The Exauren mark: spiral with crosshairs and gold datum">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Exauren | Applied Research for Complex Environments">
+<meta name="twitter:description" content="Pre-registered, reproducible research on public enforcement records, beginning with whether documented high-energy hazards predict the serious injuries that follow. The research program of LeanLogic Systems, LLC.">
+<meta name="twitter:image" content="https://www.exauren.ai/assets/exauren-mark-og.png">
+
+<!-- Entity resolution -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ResearchOrganization",
+      "@id": "https://www.exauren.ai/#organization",
+      "name": "LeanLogic Systems",
+      "legalName": "LeanLogic Systems, LLC",
+      "alternateName": "Exauren",
+      "url": "https://www.exauren.ai/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.exauren.ai/assets/exauren-mark-og.png"
+      },
+      "description": "LeanLogic Systems, LLC conducts applied research under the Exauren name: pre-registered, reproducible studies of public enforcement records in occupational safety. Its lead study, Energy-Specific Recurrence (Open Science Framework registration t6gds, 2026), tests whether documented uncontrolled high-energy hazards predict subsequent serious injury or fatality involving the same energy class. Results are reported against the registration, including negative and withdrawn hypotheses.",
+      "knowsAbout": [
+        "occupational injury epidemiology",
+        "energy-based safety",
+        "OSHA enforcement records",
+        "serious injury and fatality (SIF) prevention",
+        "pre-registered observational research",
+        "reproducible computational analysis",
+        "injury surveillance methodology",
+        "prevention science"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Knoxville",
+        "addressRegion": "TN",
+        "addressCountry": "US"
+      },
+      "email": "michael@exauren.ai",
+      "telephone": "+1-865-424-2530",
+      "founder": { "@id": "https://www.exauren.ai/#michael-beauchamp" },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Research inquiries",
+        "email": "michael@exauren.ai",
+        "telephone": "+1-865-424-2530",
+        "availableLanguage": "en"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.exauren.ai/#michael-beauchamp",
+      "name": "Michael Beauchamp",
+      "jobTitle": "Founder and Sole Investigator",
+      "worksFor": { "@id": "https://www.exauren.ai/#organization" },
+      "description": "Founder and sole investigator of the Exauren research program. Background in enterprise data architecture and applied statistical modeling in regulated, high-volume operational environments.",
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Northwestern University" },
+        { "@type": "CollegeOrUniversity", "name": "Northeastern State University" },
+        { "@type": "CollegeOrUniversity", "name": "MIT Professional Education" }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0009-6039-3970"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/mlbeauchamp",
+        "https://orcid.org/0009-0009-6039-3970"
+      ]
+    },
+    {
+      "@type": "ResearchProject",
+      "@id": "https://www.exauren.ai/#energy-specific-recurrence",
+      "name": "Energy-Specific Recurrence",
+      "url": "https://www.exauren.ai/#study",
+      "sameAs": "https://osf.io/t6gds",
+      "parentOrganization": { "@id": "https://www.exauren.ai/#organization" },
+      "member": { "@id": "https://www.exauren.ai/#michael-beauchamp" },
+      "description": "Pre-registered retrospective employer-level cohort study on national OSHA inspection, citation, accident-investigation and Severe Injury Report records, testing whether documented uncontrolled high-energy exposure (identified through a prior citation referencing a standard that establishes an energy threshold, or through a prior serious injury or fatality) predicts subsequent serious injury or fatality involving the same energy class, beyond prior injury history, establishment size and industry. Registered analyses complete; manuscript in preparation.",
+      "keywords": "occupational safety, OSHA, energy-based safety, serious injury and fatality, pre-registration, enforcement records"
+    }
+  ]
+}
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #091628; }
+
+  /* Block B, revised 2026-12-04: research identity. Exauren: Applied Research for Complex Environments.
+     Claims discipline: only what is registered, in preparation, or on the public record. No results, awards or product claims. */
+  .exauren-site {
+    --navy: #091628;
+    --navy-lift: #0e1f38;
+    --ink: #e8eaf0;
+    --ink-dim: #a9b1c2;
+    --silver: #c8ccd4;
+    --gold: #b8863f;
+    --maxw: 760px;
+
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: var(--navy);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .exauren-site *,
+  .exauren-site *::before,
+  .exauren-site *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  .exauren-site .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  .exauren-site section { padding: 72px 0; }
+  .exauren-site h2 {
+    font-size: 1.05rem; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold); font-weight: 400; margin-bottom: 28px;
+  }
+  .exauren-site p { margin-bottom: 18px; font-size: 1.06rem; }
+  .exauren-site p:last-child { margin-bottom: 0; }
+  .exauren-site .dim { color: var(--ink-dim); }
+
+  /* Navigation */
+  .exauren-site .nav { border-bottom: 1px solid rgba(200, 204, 212, 0.12); }
+  .exauren-site .nav ul {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 30px;
+    list-style: none; padding: 22px 24px; margin: 0 auto; max-width: var(--maxw);
+  }
+  .exauren-site .nav a {
+    color: var(--ink-dim); text-decoration: none; font-size: 0.74rem;
+    letter-spacing: 0.19em; text-transform: uppercase; transition: color 0.2s;
+  }
+  .exauren-site .nav a:hover { color: var(--gold); }
+  .exauren-site a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+  /* Hero */
+  .exauren-site .hero { padding: 40px 0 80px; text-align: center; }
+  .exauren-site .hero img { width: min(420px, 90vw); height: auto; display: block; margin: 0 auto 24px; }
+  .exauren-site .hero .tagline {
+    font-size: 1.45rem; font-weight: 400; color: var(--silver); letter-spacing: 0.01em; margin-bottom: 10px;
+  }
+  .exauren-site .hero .lls { font-size: 0.95rem; color: var(--ink-dim); letter-spacing: 0.08em; margin-bottom: 36px; }
+  .exauren-site blockquote {
+    border-left: 2px solid var(--gold); padding-left: 22px; margin: 0 auto 40px; max-width: 620px;
+    text-align: left; color: var(--ink); font-size: 1.24rem; font-weight: 500; font-style: italic;
+    line-height: 1.5; letter-spacing: 0.005em;
+  }
+  .exauren-site .cta {
+    display: inline-block; border: 1px solid var(--gold); color: var(--gold); text-decoration: none;
+    letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.85rem; padding: 14px 34px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .exauren-site .cta:hover { background: var(--gold); color: var(--navy); }
+  .exauren-site .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .exauren-site .hero-actions + blockquote { margin-top: 36px; margin-bottom: 0; }
+
+  /* Load-bearing statements */
+  .exauren-site .statement {
+    font-size: 1.17rem; color: var(--silver); line-height: 1.56; border-left: 1px solid var(--gold);
+    padding-left: 22px; margin-top: 32px; margin-bottom: 32px;
+  }
+  .exauren-site .statement:last-child { margin-bottom: 0; }
+
+  /* Study record table */
+  .exauren-site .record { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 0.98rem; }
+  .exauren-site .record th, .exauren-site .record td {
+    text-align: left; vertical-align: top; padding: 10px 12px 10px 0;
+    border-bottom: 1px solid rgba(200, 204, 212, 0.14);
+  }
+  .exauren-site .record th { color: var(--ink-dim); font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.78rem; width: 34%; }
+  .exauren-site .record a { color: var(--silver); text-decoration: none; border-bottom: 1px solid rgba(200,204,212,0.35); }
+  .exauren-site .record a:hover { color: var(--gold); border-color: var(--gold); }
+
+  /* Alternating lift */
+  .exauren-site .lift { background: var(--navy-lift); }
+  .exauren-site .who p strong { color: var(--silver); }
+  .exauren-site .about .name { color: var(--silver); }
+
+  /* Mark section */
+  .exauren-site .mark-sec { text-align: center; }
+  .exauren-site .mark-sec img { width: min(420px, 90vw); height: auto; margin: 0 auto 36px; display: block; }
+  .exauren-site .mark-sec p { max-width: 620px; margin-left: auto; margin-right: auto; margin-bottom: 18px; }
+
+  /* Footer */
+  .exauren-site footer { padding: 56px 0 64px; border-top: 1px solid rgba(200, 204, 212, 0.15); }
+  .exauren-site footer p { font-size: 0.95rem; color: var(--ink-dim); }
+  .exauren-site footer .footer-statement {
+    color: var(--silver); font-size: 1.02rem; border-left: 1px solid var(--gold); padding-left: 20px; margin: 26px 0;
+  }
+  .exauren-site footer .contact-line { margin-top: 26px; }
+  .exauren-site footer .links { margin-top: 22px; font-size: 0.9rem; letter-spacing: 0.06em; }
+  .exauren-site footer a { color: var(--silver); text-decoration: none; }
+  .exauren-site footer a:hover { color: var(--gold); }
+
+  @media (max-width: 520px) {
+    .exauren-site section { padding: 56px 0; }
+    .exauren-site .hero { padding: 40px 0 56px; }
+    .exauren-site .hero .tagline { font-size: 1.2rem; }
+    .exauren-site .nav ul { gap: 10px 20px; }
+    .exauren-site .record th { width: 40%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="exauren-site">
+
+  <nav class="nav" aria-label="Primary">
+    <ul>
+      <li><a href="#question">The Question</a></li>
+      <li><a href="#study">The Study</a></li>
+      <li><a href="#method">Method</a></li>
+      <li><a href="#program">Program</a></li>
+      <li><a href="#collaborate">Collaborate</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero wrap">
+    <img src="assets/exauren-mark-og.png" alt="The Exauren mark: spiral with crosshairs and gold datum">
+    <h1 class="tagline">Applied Research for Complex Environments</h1>
+    <p class="lls">The research program of LeanLogic Systems, LLC</p>
+    <p>Pre-registered, reproducible studies of public enforcement records, beginning with whether documented high-energy hazards predict the serious injuries that follow.</p>
+    <div class="hero-actions">
+      <a class="cta" href="#study">The registered study</a>
+      <a class="cta" href="#collaborate">Collaborate</a>
+    </div>
+    <blockquote>The public record contains predictive information it does not expose. Our work is to recover it, test it against what actually happened, and report the result, including when the answer is no.</blockquote>
+  </header>
+
+  <section id="question" class="lift">
+    <div class="wrap">
+      <h2>The Question</h2>
+      <p>Every year OSHA documents hundreds of thousands of workplace hazards: a missing guardrail at height, an unshored trench, exposed conductors, an unguarded machine. Each is recorded, cited and, usually, abated. The record then goes quiet.</p>
+      <p>Serious injury follows an uncontrolled release of energy: gravitational, mechanical, electrical. The hazards OSHA documents are, in physical terms, energy that has not yet been released. So the question is direct: when an employer has been documented with an uncontrolled high-energy hazard, is a serious injury or death <em>from that same energy</em> more likely to follow, beyond what the employer's size, industry and prior injuries already predict?</p>
+      <p class="statement">If the answer is yes, the record already holds a signal that could direct scarce preventive attention. If no, that too is worth knowing. Either way, the answer has to be earned under a design written down before anyone looked.</p>
+    </div>
+  </section>
+
+  <section id="study">
+    <div class="wrap">
+      <h2>The Study: Energy-Specific Recurrence</h2>
+      <p>The lead study tests whether documented uncontrolled high-energy exposure at an employer (identified through a prior OSHA citation referencing a standard that establishes an energy threshold, or through a prior serious injury or fatality) predicts subsequent serious injury or fatality involving the same energy class, beyond the predictive contribution of prior injury history, establishment size and industry.</p>
+      <table class="record" aria-label="Study record">
+        <tr><th>Registration</th><td><a href="https://osf.io/t6gds" rel="noopener" target="_blank">Open Science Framework, t6gds</a>, public since 15 October 2026</td></tr>
+        <tr><th>Design</th><td>Retrospective employer-level cohort on national OSHA inspection, citation, accident-investigation and Severe Injury Report records, 2005–2026; five energy families (fall, struck-by, caught-in, electrical, trench); placebo citations and negative controls; out-of-time validation</td></tr>
+        <tr><th>Data</th><td>Public records only, acquired as a single-day snapshot whose hashes are registered; no worker or victim identifiers enter any analysis</td></tr>
+        <tr><th>Status</th><td>Registered analyses complete; manuscript in preparation for the <em>American Journal of Industrial Medicine</em>, with a preprint to follow on medRxiv</td></tr>
+        <tr><th>Investigator</th><td>Michael Beauchamp, <a href="https://orcid.org/0009-0009-6039-3970" rel="noopener" target="_blank">ORCID 0009-0009-6039-3970</a></td></tr>
+      </table>
+      <p>Secondary and follow-on questions are registered or under development alongside it: whether the inspector's own assessment of a hazard's gravity carries additional predictive information; whether standards that state a quantity of energy predict differently from standards that state a procedure; whether the type of control an employer installs, engineered or administrative, changes what follows; and whether the same relationships hold across industries.</p>
+    </div>
+  </section>
+
+  <section id="method" class="lift">
+    <div class="wrap">
+      <h2>Method</h2>
+      <p>Every study in the program is designed before it is executed. Hypotheses, classification rules, test scripts, data snapshots and pass/fail criteria are written, hashed and publicly registered first. Results are then reported against the registration, whether supported, inconclusive or withdrawn.</p>
+      <p><strong>Pre-registration.</strong> The protocol, its rules and its tests are frozen and hash-chained; any change after registration is a logged deviation, never a silent edit.</p>
+      <p><strong>Reproducibility.</strong> Analyses run in a pinned computational environment on a registered data snapshot; a rerun reproduces the registered output byte for byte.</p>
+      <p><strong>Symmetry.</strong> Negative and null results are reported with the same prominence as positive ones. A hypothesis that fails its test is withdrawn in print, not quietly dropped.</p>
+      <p><strong>Boundaries.</strong> The program measures and reports. It does not adjudicate, and it does not identify individuals. Compliance and enforcement determinations remain with the institutions authorized to make them.</p>
+      <p class="statement">No result is characterized publicly before its record is complete, and when results are stated they are stated with their limitations attached.</p>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="wrap">
+      <h2>Program</h2>
+      <p><strong>Paper 1.</strong> Energy-Specific Recurrence on the national enforcement record. In preparation; target journal the <em>American Journal of Industrial Medicine</em>.</p>
+      <p><strong>Paper 2.</strong> A second registered study on the same cohort: deaths as the primary outcome for every energy class, and whether standards that state an energy quantity predict same-energy outcomes more strongly than standards that state a procedure.</p>
+      <p><strong>Funded extension.</strong> A NIOSH exploratory research proposal to follow publication, asking what further predictive information the public record holds but does not expose: how much energy was present, what the inspector judged, and what control was installed.</p>
+      <p><strong>Beyond the record.</strong> Whether explicit hazardous-energy characterization improves AI-assisted visual hazard assessment compared with visual recognition alone. A later horizon, dependent on partners and appropriately governed data.</p>
+      <p>The program's purpose is to learn and to share what it learns. Publication is the product.</p>
+    </div>
+  </section>
+
+  <section id="collaborate" class="lift who">
+    <div class="wrap">
+      <h2>Collaborate</h2>
+      <p>The program develops research relationships selectively, around questions the registered work has opened.</p>
+      <p><strong>Occupational epidemiologists and biostatisticians</strong>: independent methodological review of the registered design and its follow-on studies.</p>
+      <p><strong>Energy-based safety researchers</strong>: extending established constructs of hazard magnitude and direct controls onto the national enforcement record.</p>
+      <p><strong>State and federal surveillance programs</strong>: linking enforcement records to fatality and injury surveillance data where the record alone cannot see.</p>
+      <p><strong>Research sponsors and institutions</strong>: the questions sit at the intersection of injury surveillance, enforcement data and prevention science.</p>
+      <a class="cta" href="mailto:michael@exauren.ai?subject=Exauren%20research%20inquiry">Start a conversation</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About LeanLogic Systems</h2>
+      <p>LeanLogic Systems, LLC is a Tennessee limited liability company based in Knoxville. It conducts applied research under the Exauren name and is the developer and operator of the program described here.</p>
+      <p>The research is led by <strong class="name">Michael Beauchamp</strong>, founder and sole investigator. His background is in enterprise data architecture and applied statistical modeling in regulated, high-volume operational environments, including more than a decade building analytics and data infrastructure inside a Fortune 500 supply-chain organization, and earlier data engineering on healthcare claims and Medicaid member data. He holds an M.S. in Predictive Analytics from Northwestern University, a B.S. in Mathematics, and a certificate in Applied Data Science from MIT Professional Education.</p>
+      <p>Earlier Exauren work on deterministic evaluation of regulatory obligations is preserved as lineage. The program's focus is now occupational-safety research and the dissemination of what it validates.</p>
+    </div>
+  </section>
+
+  <section class="mark-sec lift">
+    <div class="wrap">
+      <h2>The Mark</h2>
+      <img src="assets/exauren-mark-og.png" alt="The Exauren mark">
+      <p>The spiral represents successive examination: repeated passes through incomplete evidence, each capable of improving the next and converging toward a better-supported account of reality.</p>
+      <p>The crosshairs establish a disciplined reference frame. Attention is directed by declared conditions and evidence, not merely by what is most visible.</p>
+      <p>The gold datum represents the condition under examination: the reality toward which the evidence must converge but which the program is never entitled to presume.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <p>Exauren is the research program of <strong>LeanLogic Systems, LLC</strong>.</p>
+      <p class="footer-statement">Exauren measures and reports. It is not adjudication. All compliance and enforcement determinations remain with the institutions and professionals legally authorized to make them. The economically and humanly preferable place to act is upstream of consequence.</p>
+      <p class="contact-line">Research inquiries:<br>
+        <a href="mailto:michael@exauren.ai?subject=Exauren%20research%20contact">michael@exauren.ai</a>&nbsp;·&nbsp;<a href="tel:+18654242530">(865) 424-2530</a>
+      </p>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/mlbeauchamp" rel="noopener" target="_blank">LinkedIn</a>&nbsp;·&nbsp;
+        <a href="https://osf.io/t6gds" rel="noopener" target="_blank">OSF t6gds</a>&nbsp;·&nbsp;
+        <a href="https://orcid.org/0009-0009-6039-3970" rel="noopener" target="_blank">ORCID</a>&nbsp;·&nbsp;
+        <a href="https://github.com/mlbeau" rel="noopener" target="_blank">GitHub</a>&nbsp;·&nbsp;
+        LeanLogic Systems, LLC&nbsp;·&nbsp;&copy; 2026
+      </p>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
